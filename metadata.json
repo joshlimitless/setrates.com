@@ -1,0 +1,7 @@
+{
+  "name": "setrates.com - Humanity Driven AI",
+  "description": "A platform to set payment rates for human-generated data, countering Dead Internet Theory with Gemini intelligence.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
